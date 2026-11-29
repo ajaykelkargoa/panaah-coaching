@@ -398,5 +398,15 @@
     "time": "15:00",
     "status": "Scheduled",
     "loggedAt": "2026-11-27T11:50:52.986Z"
+  },
+  {
+    "id": 1795934788846,
+    "coach": "Kanwardeep Singh",
+    "coachee": "Siddharth More",
+    "session": "Session 1",
+    "date": "2026-11-27",
+    "time": "10:00",
+    "status": "Completed",
+    "loggedAt": "2026-11-29T06:46:28.846Z"
   }
 ]
