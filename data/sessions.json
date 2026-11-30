@@ -418,5 +418,15 @@
     "time": "10:00",
     "status": "Completed",
     "loggedAt": "2026-11-30T05:27:38.005Z"
+  },
+  {
+    "id": 1796016488936,
+    "coach": "Gauri Nigudkar",
+    "coachee": "Nikhil Prakash Daware",
+    "session": "Session 2",
+    "date": "2026-12-11",
+    "time": "10:00",
+    "status": "Scheduled",
+    "loggedAt": "2026-11-30T05:28:08.936Z"
   }
 ]
