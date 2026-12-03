@@ -448,5 +448,15 @@
     "time": "11:00",
     "status": "Scheduled",
     "loggedAt": "2026-12-01T11:20:00.286Z"
+  },
+  {
+    "id": 1796279848082,
+    "coach": "Parag Chitnis",
+    "coachee": "Vikas Rana",
+    "session": "Session 3",
+    "date": "2026-12-03",
+    "time": "11:00",
+    "status": "Completed",
+    "loggedAt": "2026-12-03T06:37:28.082Z"
   }
 ]
