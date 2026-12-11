@@ -538,5 +538,15 @@
     "time": "10:00",
     "status": "Late reschedule by coachee (counts as completed)",
     "loggedAt": "2026-12-11T03:03:06.874Z"
+  },
+  {
+    "id": 1796958935181,
+    "coach": "Gauri Nigudkar",
+    "coachee": "Masooma Fatima",
+    "session": "Session 3",
+    "date": "2026-12-11",
+    "time": "17:00",
+    "status": "Completed",
+    "loggedAt": "2026-12-11T03:15:35.181Z"
   }
 ]
