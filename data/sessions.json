@@ -578,5 +578,15 @@
     "time": "12:00",
     "status": "Completed",
     "loggedAt": "2026-12-17T08:11:12.856Z"
+  },
+  {
+    "id": 1797740622042,
+    "coach": "Parag Chitnis",
+    "coachee": "Ayesha Sabir Shaikh",
+    "session": "Session 5",
+    "date": "2027-01-04",
+    "time": "12:00",
+    "status": "Scheduled",
+    "loggedAt": "2026-12-20T04:23:42.042Z"
   }
 ]
