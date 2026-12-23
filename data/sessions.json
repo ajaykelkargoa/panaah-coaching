@@ -588,5 +588,15 @@
     "time": "12:00",
     "status": "Scheduled",
     "loggedAt": "2026-12-20T04:23:42.042Z"
+  },
+  {
+    "id": 1798008219310,
+    "coach": "Parag Chitnis",
+    "coachee": "Anagha Joshi",
+    "session": "Session 2",
+    "date": "2026-12-23",
+    "time": "11:00",
+    "status": "Completed",
+    "loggedAt": "2026-12-23T06:43:39.310Z"
   }
 ]
