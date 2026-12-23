@@ -598,5 +598,15 @@
     "time": "11:00",
     "status": "Completed",
     "loggedAt": "2026-12-23T06:43:39.310Z"
+  },
+  {
+    "id": 1798025941117,
+    "coach": "Gauri Nigudkar",
+    "coachee": "Masooma Fatima",
+    "session": "Session 4",
+    "date": "2026-12-23",
+    "time": "05:00",
+    "status": "Completed",
+    "loggedAt": "2026-12-23T11:39:01.117Z"
   }
 ]
