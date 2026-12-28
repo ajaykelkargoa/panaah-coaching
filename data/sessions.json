@@ -608,5 +608,15 @@
     "time": "05:00",
     "status": "Completed",
     "loggedAt": "2026-12-23T11:39:01.117Z"
+  },
+  {
+    "id": 1798474122097,
+    "coach": "Theresa Fuchs-Santiago",
+    "coachee": "Aarshiya Das",
+    "session": "Session 3",
+    "date": "2027-01-08",
+    "time": "18:30",
+    "status": "Rescheduled with notice",
+    "loggedAt": "2026-12-28T16:08:42.097Z"
   }
 ]
