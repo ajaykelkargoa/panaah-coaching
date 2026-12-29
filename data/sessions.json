@@ -618,5 +618,15 @@
     "time": "18:30",
     "status": "Rescheduled with notice",
     "loggedAt": "2026-12-28T16:08:42.097Z"
+  },
+  {
+    "id": 1798518139740,
+    "coach": "Hema Sekhar",
+    "coachee": "Mrinmayi Huprikar",
+    "session": "Session 3",
+    "date": "2026-12-17",
+    "time": "19:00",
+    "status": "Completed",
+    "loggedAt": "2026-12-29T04:22:19.740Z"
   }
 ]
